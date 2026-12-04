@@ -5,7 +5,7 @@ author: Shruti Mahajan <shruti.sm87@gmail.com>
 homepage: https://github.com/Shrutimahajan/Google-AutoComplete-TextField-Flutter
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ^3.14.0
   flutter: ">=3.50.0"
 
 dependencies:

@@ -131,7 +131,7 @@ class ErrorHandler {
   }
   ErrorResponse errorResponse=ErrorResponse();
 
-  ErrorResponse handleError(var error) {
+  ErrorResponse handleError(Object error) {
     if(error.runtimeType.toString().toLowerCase() =="_TypeError".toLowerCase()){
       // return error.toString();
       errorResponse.message ="The Provided API key is invalid";
